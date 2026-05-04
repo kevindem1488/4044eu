@@ -1,0 +1,6 @@
+{
+  "name": "Admin Dashboard & Settings Manager",
+  "description": "A React-based admin panel to manage API keys and application settings with persistent storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
